@@ -1,11 +1,7 @@
 {
   "joueurs": [
     {
-      "convoque": "Non",
-      "nom": "LAINE LUDOVIC"
-    },
-    {
-      "convoque": "Non",
+      "convoque": "Oui",
       "nom": "BAUCHERON MICKAEL"
     },
     {
@@ -13,7 +9,7 @@
       "nom": "STEFFEN FRANCK"
     },
     {
-      "convoque": "Oui",
+      "convoque": "Non",
       "nom": "MONTECOT STEPHANE"
     },
     {
@@ -23,6 +19,10 @@
     {
       "convoque": "Oui",
       "nom": "LESELLIER MANUEL"
+    },
+    {
+      "convoque": "Oui",
+      "nom": "LAINE LUDOVIC"
     },
     {
       "convoque": "Oui",
@@ -37,7 +37,7 @@
       "nom": "CHENU Samuel"
     },
     {
-      "convoque": "Non",
+      "convoque": "Oui",
       "nom": "FILLET Philippe"
     },
     {
@@ -65,17 +65,17 @@
       "nom": "STEFFEN Antoine"
     },
     {
-      "convoque": "Oui",
+      "convoque": "Non",
       "nom": "DAVY Julien"
     },
     {
-      "convoque": "Oui",
+      "convoque": "Non",
       "nom": "MOUDKIR Faycal"
     }
   ],
   "equipe": "VETERANS",
-  "match_title": "ASS / Briouze",
-  "match_date": "16/10/2026",
+  "match_title": "BRIOUZE - AS LA SELLE LA FORGE",
+  "match_date": "26/11/2026",
   "match_time": "21h00",
-  "commentaire": "Au stade 19h25 photo calendrier"
+  "commentaire": "Au stade 19h45"
 }
