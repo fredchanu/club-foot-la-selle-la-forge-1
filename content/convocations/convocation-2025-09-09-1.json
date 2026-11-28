@@ -46,18 +46,18 @@
     },
     {
       "convoque": "Non",
-      "nom": "CHEVALIER Celia"
+      "nom": "FRICHOT Auriane"
     },
     {
       "convoque": "Non",
       "nom": "FRIGOT Justine"
     },
     {
-      "convoque": "Oui",
-      "nom": "FRICHOT Auriane"
+      "convoque": "Non",
+      "nom": "CHEVALIER Celia"
     },
     {
-      "convoque": "Oui",
+      "convoque": "Non",
       "nom": "RENAULT Léa "
     },
     {
@@ -65,7 +65,7 @@
       "nom": "LECONTE Manon"
     },
     {
-      "convoque": "Non",
+      "convoque": "Oui",
       "nom": "HEUVELINE Ninon"
     },
     {
@@ -73,7 +73,7 @@
       "nom": "MOULIN Ophelie"
     },
     {
-      "convoque": "Non",
+      "convoque": "Oui",
       "nom": "LANGLAIS Orlane"
     }
   ],
